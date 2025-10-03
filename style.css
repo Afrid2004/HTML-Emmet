@@ -1,0 +1,32 @@
+img{
+    width: 100%;
+}
+a{
+    text-decoration: none;
+}
+h2,p{
+    padding:0 1rem;
+}
+.section-1-box,
+.section-2-box,
+.section-3-box,
+.section-4-box,
+.section-5-box,
+.section-6-box,
+.section-7-box,
+.section-8-box,
+.section-9-box,
+.section-10-box{
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.section-box-item{
+    width: 32%;
+    margin-bottom: 1rem;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    border-radius: 10px;
+    overflow: hidden;
+}
