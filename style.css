@@ -1,8 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
 img{
     width: 100%;
 }
 a{
     text-decoration: none;
+    color: inherit;
+}
+body{
+    background-color: white;
+    font-family: "Roboto Condensed", sans-serif;
 }
 h2,p{
     padding:0 1rem;
@@ -29,4 +36,5 @@ h2,p{
     box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
     border-radius: 10px;
     overflow: hidden;
+    background-color:white;
 }
